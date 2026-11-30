@@ -49,6 +49,7 @@
       bk2: "Main sendiri dan bisa offline, masuk Google untuk simpan progres di cloud",
       bk3: "Empat kendaraan, perusahaan sendiri sampai empat depo, siang, malam, dan hujan",
       bkPlay: "Dapatkan di Google Play",
+      bkSite: "Kunjungi BangKurirGame.com",
       cpTag: "Video panjang jadi klip pendek, pakai AI",
       cpBody: "Aplikasi Windows yang mengubah video YouTube panjang jadi klip vertikal 9:16. AI membaca seluruh transkrip untuk menemukan momen yang layak dipotong, kamu rapikan di timeline, lalu render dengan caption dan hook dan jadwalkan posting lewat Repliz.",
       cp1: "Gratis di Microsoft Store, untuk Windows 10 dan 11",
