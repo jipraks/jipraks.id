@@ -1,6 +1,6 @@
 /* Tokens from the Minimalist Modern design system, plus one tint pair per product.
    --accent-strong replaces #4D7CFF as the button gradient end: white on #4D7CFF is 3.72:1, on #2E66FF it is 4.71:1.
-   Product colors only appear inside their own product tile: FreeKasir blue, Ceritopia terracotta (both from their own sites), Cuplik red (from its app). */
+   Product colors only appear inside their own product tile: FreeKasir blue, Ceritopia terracotta (both from their own sites), Cuplik red (from its app), CoTriv stage navy (from its app). */
 :root {
   --background: #FAFAFA;
   --foreground: #0F172A;
@@ -26,6 +26,9 @@
   /* Cuplik: a deeper tone of the app's red (#D34033). White on it: 6.5:1; it on the tint: 5.7:1. */
   --cp-tint: #FFECE9;
   --cp-ink: #B3261E;
+  /* CoTriv: the game's stage navy on a pale violet tint, apart from the yellow and red tiles. #0B1546 on it: 15.1:1. */
+  --cv-tint: #EFEDFF;
+  --cv-ink: #0B1546;
 
   --font-display: "Calistoga", Georgia, serif;
   --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -523,6 +526,11 @@ a {
   --ink: var(--cp-ink);
 }
 
+.product--cotriv {
+  background: var(--cv-tint);
+  --ink: var(--cv-ink);
+}
+
 .product :focus-visible {
   outline-color: var(--ink);
 }
@@ -706,6 +714,31 @@ a {
   transform: rotate(4deg);
 }
 
+/* CoTriv: the host's TV screens in wide frames, with a player's phone in front. */
+.product--cotriv .device--back {
+  width: 70%;
+  max-width: 24rem;
+  left: 0;
+  top: 0;
+  transform: rotate(-4deg);
+}
+
+.product--cotriv .device--front {
+  width: 78%;
+  max-width: 27rem;
+  right: 0;
+  top: 24%;
+  transform: rotate(2deg);
+}
+
+.product--cotriv .poster--phone {
+  width: 30%;
+  max-width: 9.5rem;
+  left: 4%;
+  bottom: 0;
+  transform: rotate(-4deg);
+}
+
 .product-visual .mascot--courier {
   width: 40%;
   max-width: 13rem;
@@ -732,7 +765,8 @@ a {
 
 .product:hover .device--front,
 .product:hover .poster--books,
-.product:hover .poster--clip {
+.product:hover .poster--clip,
+.product:hover .poster--phone {
   transform: rotate(0deg) translateY(-6px);
 }
 
@@ -1041,6 +1075,14 @@ a {
 
   .product--cuplik:hover .device--front {
     transform: rotate(-2deg);
+  }
+
+  .product--cotriv:hover .device--front {
+    transform: rotate(2deg);
+  }
+
+  .product:hover .poster--phone {
+    transform: rotate(-4deg);
   }
 
   .product:hover .poster--clip {

@@ -5,7 +5,7 @@
   var ID = {
     meta: {
       title: "PT Jipraks Digital Indonesia · Aplikasi, game, otomasi, AI, dan pelatihan",
-      description: "PT Jipraks Digital Indonesia mengembangkan aplikasi, otomasi, dan AI untuk bisnis di Indonesia, melatih tim untuk memakainya, dan membuat game mobile di studio sendiri. Pembuat FreeKasir, Ceritopia, Bang Kurir, dan Cuplik."
+      description: "PT Jipraks Digital Indonesia mengembangkan aplikasi, otomasi, dan AI untuk bisnis di Indonesia, melatih tim untuk memakainya, dan membuat game mobile di studio sendiri. Pembuat FreeKasir, Ceritopia, Bang Kurir, Cuplik, dan CoTriv."
     },
     text: {
       skip: "Langsung ke konten",
@@ -57,6 +57,13 @@
       cp3: "Framing yang mengikuti wajah, caption kata per kata, dan judul dari AI",
       cpCta: "Kunjungi cuplik.jipraks.id",
       cpStore: "Dapatkan di Microsoft Store",
+      cvTag: "Kuis seru di layar besar, jawab dari HP",
+      cvStatus: "Aplikasi Android TV segera hadir di Google Play",
+      cvBody: "Game kuis multiplayer ala acara kuis TV. Host membuka CoTriv di TV atau browser, pemain scan kode QR dan menjawab dari HP lewat browser, tanpa install dan tanpa akun. Makin cepat menjawab, makin besar poinnya, lengkap dengan papan skor animasi, podium, musik, dan efek suara.",
+      cv1: "Sampai 20 pemain per room, main dari browser HP masing-masing",
+      cv2: "350 soal dalam 7 kategori, dari geografi dunia sampai makanan Nusantara",
+      cv3: "500 sampai 1000 poin sesuai kecepatan, bonus beruntun, dan kartu hasil 9:16 untuk dibagikan",
+      cvCta: "Main di cotriv.jipraks.id",
       contactTitle: "Punya proyek, atau ingin pelatihan untuk tim Anda?",
       contactAddress: "Alamat",
       contactSupport: "Dukungan aplikasi",
@@ -78,7 +85,9 @@
       altBkRide: "Gameplay Bang Kurir: mengendarai motor kurir di jalan kota dengan petunjuk GPS, peta mini, dan speedometer",
       altBkCourier: "Kurir Bang Kurir di atas motor biru dengan boks pengiriman oranye",
       altCpEditor: "Editor Cuplik: daftar highlight AI dengan skor di kiri, pemutar video di tengah, serta awal, akhir, dan transkrip klip di kanan",
-      altCpClip: "Klip 9:16 hasil Cuplik dengan teks hook dan caption kata per kata"
+      altCpClip: "Klip 9:16 hasil Cuplik dengan teks hook dan caption kata per kata",
+      altCvPodium: "CoTriv di layar besar: podium tiga pemain teratas dan papan skor pemain lainnya",
+      altCvPhone: "HP pemain setelah permainan: juara 1 dan kartu hasil untuk dibagikan"
     }
   };
 
